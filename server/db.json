@@ -1,0 +1,113 @@
+{
+  "users": [
+    {
+      "id": "default_user_1",
+      "name": "Ibu Budi",
+      "email": "budi.parent@gmail.com",
+      "role": "primary",
+      "activePackage": "premium",
+      "createdAt": "2026-06-18T09:58:31.914Z"
+    }
+  ],
+  "children": [
+    {
+      "id": "default_child_1",
+      "userId": "default_user_1",
+      "name": "Budi",
+      "birthDate": "2024-12-25",
+      "gender": "L",
+      "homeLanguage": "Bahasa Indonesia"
+    }
+  ],
+  "screeningSessions": [
+    {
+      "id": "scr_78vbihdpo",
+      "childId": "default_child_1",
+      "date": "2026-06-18T10:04:36.609Z",
+      "ageInMonths": 17,
+      "answers": {
+        "q_12_res_1": "ya",
+        "q_12_exp_1": "belum",
+        "q_12_sos_1": "kadang"
+      },
+      "scores": {
+        "reseptif": {
+          "yesCount": 1,
+          "total": 1,
+          "score": 100
+        },
+        "ekspresif": {
+          "yesCount": 0,
+          "total": 1,
+          "score": 0
+        },
+        "sosial": {
+          "yesCount": 0.5,
+          "total": 1,
+          "score": 50
+        }
+      },
+      "overallStatus": "Red Flag"
+    }
+  ],
+  "childMilestones": [
+    {
+      "childId": "default_child_1",
+      "milestoneId": "m_12_1",
+      "status": "tercapai",
+      "updatedAt": "2026-06-18T10:04:36.609Z"
+    },
+    {
+      "childId": "default_child_1",
+      "milestoneId": "m_12_2",
+      "status": "belum",
+      "updatedAt": "2026-06-18T10:04:36.609Z"
+    },
+    {
+      "childId": "default_child_1",
+      "milestoneId": "m_12_3",
+      "status": "proses",
+      "updatedAt": "2026-06-18T10:04:36.609Z"
+    },
+    {
+      "childId": "default_child_1",
+      "milestoneId": "m_6_1",
+      "status": "proses",
+      "updatedAt": "2026-06-18T10:08:13.368Z"
+    },
+    {
+      "childId": "default_child_1",
+      "milestoneId": "m_36_4",
+      "status": "belum",
+      "updatedAt": "2026-06-18T10:08:32.799Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log_7zv89srw7",
+      "childId": "default_child_1",
+      "activityId": "act_3",
+      "date": "2026-06-18T10:05:27.094Z",
+      "status": "selesai",
+      "markedBy": "default_user_1"
+    },
+    {
+      "id": "log_a85kqm6fx",
+      "childId": "default_child_1",
+      "activityId": "act_4",
+      "date": "2026-06-18T10:07:28.162Z",
+      "status": "selesai",
+      "markedBy": "default_user_1"
+    }
+  ],
+  "aiChats": [
+    {
+      "id": "chat_jqqvmgxxm",
+      "childId": "default_child_1",
+      "userId": "default_user_1",
+      "messages": [],
+      "redFlagDetected": false,
+      "updatedAt": "2026-06-18T10:06:04.655Z"
+    }
+  ]
+}
